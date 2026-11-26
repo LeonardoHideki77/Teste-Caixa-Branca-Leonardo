@@ -1,0 +1,11 @@
+flowchart TD
+  n1([1 Entrada]) --> n2[2 conexao = abrirConexao]
+  n2 --> n3[3 monta SQL concatenando entradas]
+  n3 --> n4[4 JDBC: cria comando e executa consulta]
+  n4 -->|normal| n5{5 resultado.next?}
+  n4 -->|exceção| n7[7 catch ignora]
+  n5 -->|sim| n6[6 atualiza usuário e autenticado]
+  n5 -->|não| n8[8 return autenticado]
+  n6 --> n8
+  n7 --> n8
+  n8 --> n9([9 Saída])

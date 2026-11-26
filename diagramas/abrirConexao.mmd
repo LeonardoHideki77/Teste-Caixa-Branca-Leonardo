@@ -1,0 +1,8 @@
+flowchart TD
+  n1([1 Entrada]) --> n2[2 conexao = null]
+  n2 --> n3[3 define URL JDBC]
+  n3 --> n4[4 DriverManager.getConnection]
+  n4 -->|normal| n6[6 return conexao]
+  n4 -->|exceção| n5[5 catch ignora]
+  n5 --> n6
+  n6 --> n7([7 Saída])

@@ -1,0 +1,12 @@
+﻿=== Revised test suite ===
+PASS - valid credentials
+PASS - wrong password
+PASS - unknown user
+PASS - null input
+PASS - blank input
+PASS - injection string treated as data
+PASS - repository failure propagated
+Resultado: 7/7 tests passed.
+=== Legacy demonstration ===
+PASS - legacy: connection failure was hidden and abrirConexao returned null
+OBSERVED - without connection, autenticar hides exception and returns false.
